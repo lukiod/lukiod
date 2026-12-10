@@ -14,7 +14,10 @@
 **Merged PRs, this month**
 
 <!-- RECENT-PRS:START -->
-_Nothing merged this month yet._
+| Repo | What it was |
+|---|---|
+| [NVIDIA/cuml](https://github.com/NVIDIA/cuml/pull/8634) | Allow single-class targets in StratifiedKFold |
+| [NVIDIA/cuml](https://github.com/NVIDIA/cuml/pull/8629) | Route nested set_params to child estimators in ColumnTransformer |
 <!-- RECENT-PRS:END -->
 
 ---
