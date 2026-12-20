@@ -1,22 +1,30 @@
 # Mohak Gupta · `lukiod`
 
-**I build agent systems that ship real code, not demos.** Agent pipelines that source, patch, test and land changes on their own — plus the ML infrastructure and debugger tooling underneath them.
+**I build agent systems that ship real code, not demos.** Pipelines that find a bug, patch it, test it and land it — plus the ML infrastructure and debugger tooling that keeps them honest.
 
-[![Follow Mohak Gupta (lukiod) on GitHub](https://img.shields.io/github/followers/lukiod?label=Follow&style=social)](https://github.com/lukiod)
-[![Mohak Gupta on LinkedIn](https://img.shields.io/badge/LinkedIn-3572A5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gupta-mohak)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lukiod/lukiod/main/assets/banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/lukiod/lukiod/main/assets/banner-light.svg" alt="Terminal banner for Mohak Gupta: agent systems, ML infrastructure, CUDA; merged work in NVIDIA, Microsoft, Google, tenstorrent, Automattic, Livepeer, BasedHardware" width="720">
+  </picture>
+</p>
 
-**Search terms:** AI agents · agent frameworks · LLM inference and tooling · RAG · CUDA and GPU scheduling · PyTorch · MLOps · federated learning · zero-knowledge proofs · model explainability · Python · Rust · TypeScript
+**Shipped to** [NVIDIA](https://github.com/search?q=org%3ANVIDIA%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests) · [Microsoft](https://github.com/search?q=org%3AMicrosoft%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests) · [Google](https://github.com/search?q=org%3AGoogle%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests) · [tenstorrent](https://github.com/search?q=org%3Atenstorrent%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests) · [Automattic](https://github.com/search?q=org%3AAutomattic%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests) · [Livepeer](https://github.com/search?q=org%3Alivepeer%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests) · [BasedHardware](https://github.com/search?q=org%3ABasedHardware%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests)
+<sub>Every link above is a live search of my merged PRs in that org.</sub>
 
----
+**Areas** agent pipelines · LLM tooling · inference and CUDA scheduling · PyTorch · MLOps · federated learning · zero-knowledge proofs · explainability · Python · Rust · TypeScript
 
-**What I work on**
-* **Agent pipelines** → source, fix, test, ship real code
-* **ML infra and debugger tooling** → inference optimization, CUDA scheduling
-* **Trustworthy AI** → federated learning, zero-knowledge proofs, explainability
+## Featured work
 
----
+| Project | What it is |
+|:--|:--|
+| **[CodeConclave](https://github.com/lukiod/CodeConclave)** | AI-enhanced multi-language editor — live syntax highlighting, intelligent completion, debugging across stacks |
+| **[dispatch-voice](https://github.com/lukiod/dispatch-voice)** | After-hours voice intake for service businesses; every call sealed in a verifiable audit trail |
+| **[DeepFake-Detection](https://github.com/lukiod/DeepFake-Detection)** | ResNeXt + LSTM pipeline for detecting manipulated video |
 
-**Merged PRs, all of them**
+## Open source
+
+<sub>Every merged PR, all of it — public repos only, rebuilt from the GitHub API by the workflow in this repo.</sub>
 
 <!-- MERGED-PRS:START -->
 **61 merged PRs** across **30 repos** · 2025 → 2026
@@ -101,9 +109,8 @@
 </details>
 <!-- MERGED-PRS:END -->
 
----
+## Background
 
-**Background**
 * Backend and automation infrastructure for a data-driven marketing platform → real recurring revenue
 * Cerebras Fellowship → paper to deployable product on Cerebras hardware
 * Deep Learning Research Intern, IIT Roorkee → SegFormer and CFAN work, 82% mIoU
@@ -112,4 +119,7 @@
 
 ---
 
-<sub>This README maintains itself: a scheduled workflow rebuilds the PR list above from the GitHub API.</sub>
+[![Follow Mohak Gupta on GitHub](https://img.shields.io/github/followers/lukiod?label=Follow&style=social)](https://github.com/lukiod)
+[![Mohak Gupta on LinkedIn](https://img.shields.io/badge/LinkedIn-3572A5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gupta-mohak)
+
+<sub>No stats cards, no streak counters — the PR table above is the record. Refreshed on the 1st of each month.</sub>
