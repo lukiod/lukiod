@@ -19,12 +19,12 @@
 **Merged PRs, all of them**
 
 <!-- MERGED-PRS:START -->
-**80 merged PRs** across **32 repos** · 2024 → 2026
+**61 merged PRs** across **30 repos** · 2025 → 2026
 
-<sub>`2024` ████ 18 &nbsp;·&nbsp; `2025` ██ 10 &nbsp;·&nbsp; `2026` ████████████ 52</sub>
+<sub>`2025` ██ 10 &nbsp;·&nbsp; `2026` ████████████ 51</sub>
 
 <details open>
-<summary><b>2026</b> — 52 merged PRs</summary>
+<summary><b>2026</b> — 51 merged PRs</summary>
 
 | Merged | Repo | What it was |
 |:--|:--|:--|
@@ -78,7 +78,6 @@
 | Aug 4 | [usestrix/strix](https://github.com/usestrix/strix/pull/945) | Create credential files with owner-only permissions |
 | Jul 31 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp/pull/1313) | fix(graph-ui): rank Accept-Language by q instead of substring match |
 | Jul 26 | [Automattic/harper](https://github.com/Automattic/harper/pull/3884) | test: pin phrasal-verb handling of "rollback" and "comeback" (#3239) |
-| Mar 5 | [cudamgr/demo-repository](https://github.com/cudamgr/demo-repository/pull/2) | Add workflow badges to README |
 | Feb 24 | [wespreadjam/jam-discord-bot](https://github.com/wespreadjam/jam-discord-bot/pull/7) | feat: native github PR webhook announcements and user tagging |
 
 </details>
@@ -98,32 +97,6 @@
 | Jan 13 | [CowTheGreat/Real-Time-Audio-Recorder-and-Transcriber-using-Whisper-AI](https://github.com/CowTheGreat/Real-Time-Audio-Recorder-and-Transcriber-using-Whisper-AI/pull/60) | added confidence score to it |
 | Jan 12 | [CowTheGreat/Real-Time-Audio-Recorder-and-Transcriber-using-Whisper-AI](https://github.com/CowTheGreat/Real-Time-Audio-Recorder-and-Transcriber-using-Whisper-AI/pull/57) | added support for drag n drop |
 | Jan 12 | [CowTheGreat/Real-Time-Audio-Recorder-and-Transcriber-using-Whisper-AI](https://github.com/CowTheGreat/Real-Time-Audio-Recorder-and-Transcriber-using-Whisper-AI/pull/50) | Emotion Detection in Speech #40 |
-
-</details>
-
-<details>
-<summary><b>2024</b> — 18 merged PRs</summary>
-
-| Merged | Repo | What it was |
-|:--|:--|:--|
-| Dec 27 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/37) | Beta testing |
-| Dec 19 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/33) | added colors to config |
-| Dec 19 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/32) | roc auc solved for multi class |
-| Dec 19 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/31) | hydra model with dynamic naming |
-| Dec 18 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/30) | added new code for multiclass |
-| Dec 18 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/29) | removed unnecessary files |
-| Dec 17 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/28) | hydra into pipeline |
-| Dec 14 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/27) | hydra logging |
-| Dec 13 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/26) | Revert "hydra with config attachment dont testhydra.py python testhydra.py --…" |
-| Dec 13 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/25) | hydra with config attachment dont testhydra.py python testhydra.py --… |
-| Dec 6 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/23) | updating branch |
-| Dec 6 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/22) | Pipeline working automatically even with splitting |
-| Dec 5 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/19) | added a config file this needed to be reviewed |
-| Dec 4 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/18) | done |
-| Dec 4 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/16) | Xray_eda.py added |
-| Dec 4 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/15) | split code added and various code changes |
-| Dec 3 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/4) | Adding enhanced xray .ipynb to main |
-| Nov 28 | [Krigupt/Dental_classification-pipeline](https://github.com/Krigupt/Dental_classification-pipeline/pull/2) | xray eda analysis |
 
 </details>
 <!-- MERGED-PRS:END -->
