@@ -59,7 +59,8 @@ for page in range(1, 6):  # 500 results is generous headroom over real history
         merged_at = item.get("pull_request", {}).get("merged_at")
         if not merged_at:
             continue
-        if repo.startswith("MershLab/") or repo.startswith("lukiod/"):
+        # my own projects and orgs: cudamgr (CudaMgr), MershLab, this profile
+        if repo.split("/")[0].lower() in {"cudamgr", "mershlab", "lukiod"}:
             continue
         if not is_public(repo):
             continue

@@ -17,6 +17,7 @@
 
 ## Featured work
 
+- **[CudaMgr](https://github.com/cudamgr/cudamgr)** — nvm for CUDA: install, pin and switch toolkit versions without root; one SHA256-verified Rust binary for Windows and Linux · [cudamgr.github.io](https://cudamgr.github.io)
 - **[CodeConclave](https://github.com/lukiod/CodeConclave)** — agent-ready multi-language editor: live syntax highlighting, intelligent completion, debugging
 - **[dispatch-voice](https://github.com/lukiod/dispatch-voice)** — after-hours voice intake for service businesses; every call sealed in a verifiable audit trail
 - **[DeepFake-Detection](https://github.com/lukiod/DeepFake-Detection)** — ResNeXt + LSTM pipeline for detecting manipulated video
