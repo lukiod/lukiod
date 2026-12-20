@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 from collections import defaultdict
 from datetime import datetime
@@ -10,6 +11,31 @@ QUERY = "author:lukiod+type:pr+is:merged"
 
 START = "<!-- MERGED-PRS:START -->"
 END = "<!-- MERGED-PRS:END -->"
+
+_public = {}
+
+
+def is_public(repo):
+    """Only link PRs a visitor can open: private repos 404 for everyone else.
+
+    The search index is scoped to the token, so a token with more access (a
+    local run with a personal token) would otherwise list repos the README
+    cannot link to.
+    """
+    if repo not in _public:
+        req = urllib.request.Request(
+            f"https://api.github.com/repos/{repo}",
+            headers={
+                "Authorization": f"Bearer {TOKEN}",
+                "Accept": "application/vnd.github+json",
+            },
+        )
+        try:
+            _public[repo] = not json.load(urllib.request.urlopen(req))["private"]
+        except urllib.error.HTTPError:
+            _public[repo] = False
+    return _public[repo]
+
 
 merged = []
 for page in range(1, 6):  # 500 results is generous headroom over real history
@@ -34,6 +60,8 @@ for page in range(1, 6):  # 500 results is generous headroom over real history
         if not merged_at:
             continue
         if repo.startswith("MershLab/") or repo.startswith("lukiod/"):
+            continue
+        if not is_public(repo):
             continue
         merged.append(
             {
