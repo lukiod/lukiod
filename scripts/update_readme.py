@@ -76,10 +76,6 @@ for page in range(1, 6):  # 500 results is generous headroom over real history
         break
 
 
-def bar(n, peak):
-    return "\u2588" * max(1, round(n / peak * 12))
-
-
 lines = []
 if merged:
     by_year = defaultdict(list)
@@ -91,17 +87,8 @@ if merged:
     span = f"{years[-1]} \u2192 {years[0]}" if len(years) > 1 else str(years[0])
 
     lines.append(
-        f"**{len(merged)} merged PRs** across **{repos} repos** \u00b7 {span}"
-    )
-    lines.append("")
-    peak = max(len(by_year[y]) for y in years)
-    lines.append(
-        "<sub>"
-        + " &nbsp;\u00b7&nbsp; ".join(
-            f"`{y}` {bar(len(by_year[y]), peak)} {len(by_year[y])}"
-            for y in sorted(years)
-        )
-        + "</sub>"
+        f"**{len(merged)} merged PRs** into **{repos} repositories** "
+        f"outside my own projects \u00b7 {span}"
     )
     lines.append("")
 

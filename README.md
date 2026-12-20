@@ -10,26 +10,23 @@
 </p>
 
 **Shipped to** [NVIDIA](https://github.com/search?q=org%3ANVIDIA%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests) · [Microsoft](https://github.com/search?q=org%3AMicrosoft%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests) · [Google](https://github.com/search?q=org%3AGoogle%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests) · [tenstorrent](https://github.com/search?q=org%3Atenstorrent%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests) · [Automattic](https://github.com/search?q=org%3AAutomattic%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests) · [Livepeer](https://github.com/search?q=org%3Alivepeer%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests) · [BasedHardware](https://github.com/search?q=org%3ABasedHardware%20author%3Alukiod%20is%3Apr%20is%3Amerged&type=pullrequests)
-<sub>Every link above is a live search of my merged PRs in that org.</sub>
+
+<sub>Each link is a live search of my merged PRs in that org — the claim is one click from proof.</sub>
 
 **Areas** agent pipelines · LLM tooling · inference and CUDA scheduling · PyTorch · MLOps · federated learning · zero-knowledge proofs · explainability · Python · Rust · TypeScript
 
 ## Featured work
 
-| Project | What it is |
-|:--|:--|
-| **[CodeConclave](https://github.com/lukiod/CodeConclave)** | AI-enhanced multi-language editor — live syntax highlighting, intelligent completion, debugging across stacks |
-| **[dispatch-voice](https://github.com/lukiod/dispatch-voice)** | After-hours voice intake for service businesses; every call sealed in a verifiable audit trail |
-| **[DeepFake-Detection](https://github.com/lukiod/DeepFake-Detection)** | ResNeXt + LSTM pipeline for detecting manipulated video |
+- **[CodeConclave](https://github.com/lukiod/CodeConclave)** — agent-ready multi-language editor: live syntax highlighting, intelligent completion, debugging
+- **[dispatch-voice](https://github.com/lukiod/dispatch-voice)** — after-hours voice intake for service businesses; every call sealed in a verifiable audit trail
+- **[DeepFake-Detection](https://github.com/lukiod/DeepFake-Detection)** — ResNeXt + LSTM pipeline for detecting manipulated video
 
 ## Open source
 
 <sub>Every merged PR, all of it — public repos only, rebuilt from the GitHub API by the workflow in this repo.</sub>
 
 <!-- MERGED-PRS:START -->
-**61 merged PRs** across **30 repos** · 2025 → 2026
-
-<sub>`2025` ██ 10 &nbsp;·&nbsp; `2026` ████████████ 51</sub>
+**61 merged PRs** into **30 repositories** outside my own projects · 2025 → 2026
 
 <details open>
 <summary><b>2026</b> — 51 merged PRs</summary>
